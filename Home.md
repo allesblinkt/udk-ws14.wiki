@@ -1,7 +1,7 @@
 ## Übungen
 
 * [Tag 2](Exercise-Day2)
-* [Tag 3](Exercise-Day3)
+* [Tag 3](Exercise-Day3) (Mittwoch, 5. November)
 
 
 ## Recherche
