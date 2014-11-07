@@ -1,1 +1,16 @@
-Welcome to the udk-ws14 wiki!
+## Übungen
+
+* [Tag 2](Exercise-Day2)
+* [Tag 3](Exercise-Day3)
+
+
+## Recherche
+
+* Pinterest: [Kunst](http://www.pinterest.com/allesblinkt/flatlandsurfaces-in-art/), [Design](http://www.pinterest.com/allesblinkt/flatlandsurfaces-in-design/), [Theorie](http://www.pinterest.com/allesblinkt/flatlandsurfaces-in-theory/), [Technologie](http://www.pinterest.com/allesblinkt/flatlandsurfaces-in-technology/), 
+
+
+## Code
+
+Das Repository für alle Sketche ist: https://github.com/allesblinkt/udk-ws14/
+
+Es lohnt sich dafür git zu benutzen, ansonsten gibt es alles auch als Zip: https://codeload.github.com/allesblinkt/udk-ws14/zip/master
