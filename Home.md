@@ -14,3 +14,11 @@
 Das Repository für alle Sketche ist: https://github.com/allesblinkt/udk-ws14/
 
 Es lohnt sich dafür git zu benutzen, ansonsten gibt es alles auch als Zip: https://codeload.github.com/allesblinkt/udk-ws14/zip/master
+
+
+## Tutorials
+
+* [Processing.org Tutorials](https://processing.org/tutorials/)
+* [Fun Programming](http://funprogramming.org)
+* [Plethora Project](http://www.plethora-project.com/2011/09/12/processing-tutorials/)
+* [The Nature of Code](http://natureofcode.com)
