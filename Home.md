@@ -4,6 +4,7 @@
 * [Tag 3](Exercise-Day3) (Mittwoch, 5. November)
 * [Tag 4](Exercise-Day4) (Mittwoch, 12. November)
 * [Tag 5](Exercise-Day5) (Mittwoch, 17. November)
+* [Tag 6](Exercise-Day6)
 
 ## Recherche
 
