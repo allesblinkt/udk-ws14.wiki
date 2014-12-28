@@ -34,7 +34,7 @@ How could the people of Flatland use the signals to modify the surface they are 
 
 ## Aufgabenstellung
 
-Wir werden aus Dominiks Kurse Signale verschiedener Sensoren bekommen. Für ein Beispiel wie so etwas aussehen kann, schaut Euch bitte [https://github.com/allesblinkt/udk-ws14/tree/master/dominik/sensor_value_replayer](diesen Sketch) um ein Gefühl dafür zu bekommen wie schnell und komplex die Signale sind.
+Wir werden aus Dominiks Kurse Signale verschiedener Sensoren bekommen. Für ein Beispiel wie so etwas aussehen kann, schaut Euch bitte [diesen Sketch](https://github.com/allesblinkt/udk-ws14/tree/master/dominik/sensor_value_replayer) um ein Gefühl dafür zu bekommen wie schnell und komplex die Signale sind.
 
 Jeder von Euch soll ein Konzept umsetzen, bei dem eine flache Oberfläche durch ein oder mehrere Signale verändert wird um den Bewohnern von Flatland bei ihrer Flucht in Richtung der anderen Welt zu helfen.
 
