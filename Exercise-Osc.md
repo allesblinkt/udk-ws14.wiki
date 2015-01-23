@@ -16,6 +16,9 @@ Versucht das Senden der Werte in Euren Sketch einzubauen, der die Sensorwerte vo
 
 Genauso solltet Ihr auch versuchen Werte in den Sketches zu empfangen, die die Oberfläche generieren.
 
+Wenn Ihr keinen Sensor habt, versucht andere Werte zu übertragen. Das können berechnete Signale sein oder auch einfache Sachen wie die Mausposition.
+
+
 ### Nachrichten
 
 Die Nachrichten die geschickt werden sollten schon einen sinnvollen Namen haben, wie z.B. `/benjamin/brightness`. 
